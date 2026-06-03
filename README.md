@@ -2,6 +2,10 @@
 
 A simple and clean Todo App built using React.
 
+## Live Demo
+
+[View Project](https://react-todo-app-pink-eight.vercel.app/)
+
 ## Features
 
 - Add new tasks
